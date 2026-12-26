@@ -1,0 +1,8 @@
+queue_rules:
+  - name: default
+    merge_conditions:
+      - check-success = ci
+      - "#approved-reviews-by >= 1"
+
+merge_protections_settings:
+  auto_merge_conditions: true
